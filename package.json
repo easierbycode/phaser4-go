@@ -1,0 +1,9 @@
+{
+  "name": "phaser4-go",
+  "version": "1.0.1",
+  "description": "Phaser 4 GameObject wrappers for Deno (JSR package)",
+  "license": "MIT",
+  "dependencies": {
+    "phaser": "4.0.0-rc.4"
+  }
+}
